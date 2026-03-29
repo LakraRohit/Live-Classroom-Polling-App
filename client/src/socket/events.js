@@ -1,0 +1,10 @@
+// Socket.IO event name constants
+export const JOIN_SESSION = 'join-session';
+export const STUDENT_LIST_UPDATE = 'student-list-update';
+export const NEW_QUESTION = 'new-question';
+export const QUESTION_START = 'question-start';
+export const SUBMIT_ANSWER = 'submit-answer';
+export const TIMER_ENDED = 'timer-ended';
+export const CHAT_MESSAGE = 'chat-message';
+export const KICK_STUDENT = 'kick-student';
+export const KICKED = 'kicked';
